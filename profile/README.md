@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/banner.jpg" alt="Yeying Lab: Game World Models" width="100%">
+<img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/banner.jpg" alt="YeyingLab: Game World Models" width="100%">
 
 **Real-time interactive game world models.** *Press a key, and the model draws the next frame of the game world.*
 

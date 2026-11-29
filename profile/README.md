@@ -4,7 +4,9 @@
 
 **Real-time interactive game world models.** *Press a key, and the model draws the next frame of the game world.*
 
-[Homepage](https://jinyeying.github.io/) · [🤗 Hugging Face](https://huggingface.co/collections/yeyingjin/yeyinglab) · [Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Coding agents](#coding-agents-and-world-model-infrastructure) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on) · [Join us](https://zhuanlan.zhihu.com/p/2070315664162689467)
+YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) (Tencent · NUS) · [🤗 Hugging Face](https://huggingface.co/collections/yeyingjin/yeyinglab) · 📢 We're hiring research interns: [Join us](https://zhuanlan.zhihu.com/p/2070315664162689467)
+
+[Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Coding agents](#coding-agents-and-world-model-infrastructure) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on)
 
 **16 projects · 14 papers · 15 open-source codebases · 11 models · 9 datasets · 4 demos**
 
@@ -13,10 +15,6 @@
 </div>
 
 https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
-
-YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) (Tencent · NUS).
-
-📢 We're hiring research interns. [Zhihu](https://zhuanlan.zhihu.com/p/2070315664162689467)
 
 ## Agentic gameplay and real-time world editing
 

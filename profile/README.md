@@ -36,13 +36,13 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <tr>
 <td width="50%" valign="top">
 <a href="https://yeyinglab.github.io/UnboundRun/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/unboundrun.gif" width="100%" alt="UnboundRun demo"></a>
-<p><b>UnboundRun</b>&nbsp; <img src="https://img.shields.io/badge/Coming-soon-f0883e?style=flat-square" alt="Coming soon" align="absmiddle"></p>
-<p>Endless parkour in many art styles, rendered live at 40 fps.</p>
+<p><b>UnboundRun</b>&nbsp; <img src="https://img.shields.io/badge/Coming-soon-f0883e?style=flat-square" alt="Coming soon" align="absmiddle"><br><sub><i>Endless Parkour in Many Art Styles</i></sub></p>
+<p>Every frame of the parkour run is rendered live at 40 fps, in many art styles. Code and models are coming soon.</p>
 <p><a href="https://yeyinglab.github.io/UnboundRun/">Project</a> · <a href="https://github.com/YeyingLab/UnboundRun"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-unboundrun.svg" alt="GitHub stars" align="absmiddle"></a> · <i>Code coming soon</i></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://jimntu.github.io/gamedirector/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/gamedirector.gif" width="100%" alt="GameDirector demo"></a>
-<p><b>GameDirector</b>&nbsp; <img src="https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square" alt="arXiv 2026" align="absmiddle"><br><sub><i>Decoupling Gameplay Logic from Rendering for Player-Configurable Game World Models</i></sub></p>
+<p><b>GameDirector</b>&nbsp; <img src="https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square" alt="arXiv 2026" align="absmiddle"><br><sub><i>Decoupling Gameplay Logic from Rendering for Game World Models</i></sub></p>
 <p>An agent runs the rules, states and NPC tactics while a world model renders them: boss action quality +39.9%.</p>
 <p><a href="https://arxiv.org/abs/2609.25652">arXiv</a> · <a href="https://jimntu.github.io/gamedirector/">Project</a> · <a href="https://huggingface.co/papers/2609.25652"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2609.25652.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/GameDirector"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-gamedirector.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/onepiece1999/GameDirector"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-onepiece1999-gamedirector.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/onepiece1999/GameDirector-Training-Data"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-onepiece1999-gamedirector-training-data.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
@@ -56,13 +56,13 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <td width="50%" valign="top">
 <a href="https://teawhite.cn/GameCrafter/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/gamecrafter.gif" width="100%" alt="GameCrafter demo"></a>
 <p><b>GameCrafter</b>&nbsp; <img src="https://img.shields.io/badge/Preprint-2026-6e7781?style=flat-square" alt="Preprint 2026" align="absmiddle"><br><sub><i>An Agentic Framework for Multi-Gameplay Game World Generation</i></sub></p>
-<p>Coding agents turn one prompt into a playable multi-gameplay 3D world; best overall score (87.77) on a ten-task benchmark.</p>
+<p>Coding agents turn one prompt into a playable multi-gameplay 3D world; best overall score (87.77) on ten tasks.</p>
 <p><a href="https://github.com/YeyingLab/GameCrafter/blob/main/paper/GameCrafter.pdf">Paper</a> · <a href="https://teawhite.cn/GameCrafter/">Project</a> · <a href="https://github.com/YeyingLab/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-gamecrafter.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/teawhite/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-teawhite-gamecrafter.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://openenvision.org/WorldFoundry"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/worldfoundry.jpg" width="100%" alt="WorldFoundry demo"></a>
 <p><b>WorldFoundry</b>&nbsp; <img src="https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square" alt="arXiv 2026" align="absmiddle"><br><sub><i>Towards Unified Infrastructure for World Intelligence</i></sub></p>
-<p>One framework to run and evaluate world models: 270 models, 74 benchmarks and 62 metrics across video, 3D, 4D, interactive and embodied worlds. #2 on Hugging Face Daily Papers.</p>
+<p>One framework to run and evaluate world models: 270 models, 74 benchmarks, 62 metrics. #2 on HF Daily Papers.</p>
 <p><a href="https://arxiv.org/abs/2611.10771">arXiv</a> · <a href="https://openenvision.org/WorldFoundry">Project</a> · <a href="https://huggingface.co/papers/2611.10771"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2611.10771.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/OpenEnvision/WorldFoundry"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-openenvision-worldfoundry.svg" alt="GitHub stars" align="absmiddle"></a></p>
 </td>
 </tr>
@@ -74,7 +74,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <tr>
 <td width="50%" valign="top">
 <a href="https://yeyinglab.github.io/SCOPE/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/scope.gif" width="100%" alt="SCOPE demo"></a>
-<p><b>SCOPE</b>&nbsp; <img src="https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square" alt="arXiv 2026" align="absmiddle"><br><sub><i>Simulating Cross-game Operations in Playable Environments for FPS World Models</i></sub></p>
+<p><b>SCOPE</b>&nbsp; <img src="https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square" alt="arXiv 2026" align="absmiddle"><br><sub><i>Simulating Cross-game Operations for FPS World Models</i></sub></p>
 <p>An FPS world model trained on CrossFPS, the first multi-game FPS dataset: 69K clips, 7 titles, 10-DoF controls.</p>
 <p><a href="https://arxiv.org/abs/2605.23345">arXiv</a> · <a href="https://yeyinglab.github.io/SCOPE/">Project</a> · <a href="https://huggingface.co/papers/2605.23345"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2605.23345.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/SCOPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-scope.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/zizhaotong/SCOPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-zizhaotong-scope.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/collections/zizhaotong/crossfps"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-collection-zizhaotong-crossfps.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
@@ -88,7 +88,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <tr>
 <td width="50%" valign="top">
 <a href="https://teawhite.cn/ActionRoPE/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/actionrope.gif" width="100%" alt="ActionRoPE demo"></a>
-<p><b>ActionRoPE</b>&nbsp; <img src="https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square" alt="arXiv 2026" align="absmiddle"><br><sub><i>Action as Coordinates for Spatially Consistent Control in Planar-Camera Game World Models</i></sub></p>
+<p><b>ActionRoPE</b>&nbsp; <img src="https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square" alt="arXiv 2026" align="absmiddle"><br><sub><i>Action as Coordinates for Spatially Consistent Control</i></sub></p>
 <p>Actions become world-coordinate rotary positions: 66% less revisit drift, on 1.3B–33B backbones.</p>
 <p><a href="https://arxiv.org/abs/2610.25861">arXiv</a> · <a href="https://teawhite.cn/ActionRoPE/">Project</a> · <a href="https://huggingface.co/papers/2610.25861"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2610.25861.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/ActionRoPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-actionrope.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/teawhite/ActionRoPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hflike-model-teawhite-actionrope.svg" alt="Hugging Face model likes" align="absmiddle"></a> · <a href="https://huggingface.co/spaces/hugging-apps/actionrope">🤗 Demo</a></p>
 </td>
@@ -124,7 +124,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 </td>
 <td width="50%" valign="middle">
 <p><b>WorldMind</b>&nbsp; <img src="https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square" alt="arXiv 2026" align="absmiddle"><br><sub><i>Decoupled Game World Model for State-Aware NPC Behavior</i></sub></p>
-<p>The first decoupled game world model for NPC behavior, from understanding to generation; preferred in ~70% of comparisons.</p>
+<p>The first decoupled world model for NPC behavior, from understanding to generation; preferred ~70% of the time.</p>
 <p><a href="https://arxiv.org/abs/2608.21439">arXiv</a> · <a href="https://teawhite.cn/worldmind_projectpage/">Project</a> · <a href="https://huggingface.co/papers/2608.21439"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2608.21439.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/WorldMind"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-worldmind.svg" alt="GitHub stars" align="absmiddle"></a></p>
 </td>
 </tr>

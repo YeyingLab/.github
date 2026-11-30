@@ -13,8 +13,8 @@ models/teawhite/maliang
 models/YeyingLab/StatePlay
 models/YeyingLab/GameDirector
 models/DANNY621/H3-World
-models/INV-WZQ/ReactiveGWM-Models
-models/INV-WZQ/ReactiveGWM-v2-Models
+models/YeyingLab/ReactiveGWM-Models
+models/YeyingLab/ReactiveGWM-v2-Models
 models/yuzhewu207/Wizard
 models/zizhaotong/SCOPE
 models/15y6u87/MaLiang
@@ -43,8 +43,8 @@ datasets/DANNY621/SF_Baseline_Test
 datasets/DANNY621/SF3_Baseline_Test
 
 # Datasets: ReactiveGWM (Zeqing Wang)
-datasets/INV-WZQ/ReactiveGWM-Datasets
-datasets/INV-WZQ/ReactiveGWM-v2-Datasets
+datasets/YeyingLab/ReactiveGWM-Datasets
+datasets/YeyingLab/ReactiveGWM-v2-Datasets
 
 # Datasets: Wizard (Yuzhe Wu)
 datasets/yuzhewu207/wizard

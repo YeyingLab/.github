@@ -10,8 +10,8 @@
 models/teawhite/ActionRoPE-internal
 models/teawhite/ActionRoPE
 models/teawhite/maliang
-models/onepiece1999/StatePlay
-models/onepiece1999/GameDirector
+models/YeyingLab/StatePlay
+models/YeyingLab/GameDirector
 models/DANNY621/H3-World
 models/INV-WZQ/ReactiveGWM-Models
 models/INV-WZQ/ReactiveGWM-v2-Models
@@ -33,8 +33,8 @@ datasets/teawhite/EYBX-processed
 datasets/teawhite/grid
 
 # Datasets: StatePlay, GameDirector (Zijun Lin)
-datasets/onepiece1999/StatePlay-Dataset
-datasets/onepiece1999/GameDirector-Training-Data
+datasets/YeyingLab/StatePlay-Dataset
+datasets/YeyingLab/GameDirector-Training-Data
 datasets/onepiece1999/nrftw
 
 # Datasets: H3-World (Danze Chen)

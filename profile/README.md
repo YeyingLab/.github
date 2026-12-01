@@ -41,10 +41,10 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <p><a href="https://yeyinglab.github.io/UnboundRun/">Project</a> · <a href="https://github.com/YeyingLab/UnboundRun"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-unboundrun.svg" alt="GitHub stars" align="absmiddle"></a> · Code coming soon</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://teawhite.cn/GameCrafter/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/gamecrafter.gif" width="100%" alt="GameCrafter demo"></a>
+<a href="https://yeyinglab.github.io/GameCrafter/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/gamecrafter.gif" width="100%" alt="GameCrafter demo"></a>
 <p><b>GameCrafter</b> — Builds worlds from a prompt.</p>
 <p>Coding agents build a playable multi-gameplay 3D world; best overall score (87.77) on ten tasks.</p>
-<p><a href="https://github.com/YeyingLab/GameCrafter/blob/main/paper/GameCrafter.pdf">Paper</a> · <a href="https://teawhite.cn/GameCrafter/">Project</a> · <a href="https://github.com/YeyingLab/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-gamecrafter.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/teawhite/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-teawhite-gamecrafter.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
+<p><a href="https://github.com/YeyingLab/GameCrafter/blob/main/paper/GameCrafter.pdf">Paper</a> · <a href="https://yeyinglab.github.io/GameCrafter/">Project</a> · <a href="https://github.com/YeyingLab/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-gamecrafter.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/teawhite/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-teawhite-gamecrafter.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 </tr>
 <tr>

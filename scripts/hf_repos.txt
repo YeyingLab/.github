@@ -8,22 +8,22 @@
 
 # Models
 models/teawhite/ActionRoPE-internal
-models/teawhite/ActionRoPE
+models/YeyingLab/ActionRoPE
 models/teawhite/maliang
 models/YeyingLab/StatePlay
 models/YeyingLab/GameDirector
 models/DANNY621/H3-World
 models/YeyingLab/ReactiveGWM-Models
 models/YeyingLab/ReactiveGWM-v2-Models
-models/yuzhewu207/Wizard
-models/zizhaotong/SCOPE
-models/15y6u87/MaLiang
+models/YeyingLab/Wizard
+models/YeyingLab/SCOPE
+models/YeyingLab/MaLiang
 models/zwpro/UniFit
 models/zwpro/boomvvt
 models/MatrixTeam/Incantation_preview_margit
 
 # Datasets: GameCrafter, ActionRoPE, WorldMind, MaLiang (Zhiyang Deng)
-datasets/teawhite/GameCrafter
+datasets/YeyingLab/GameCrafter
 datasets/teawhite/GameCrafter-Parkour
 datasets/teawhite/GameCrafter-Parkour-v3
 datasets/teawhite/GameCrafter-Data-v10
@@ -47,25 +47,25 @@ datasets/YeyingLab/ReactiveGWM-Datasets
 datasets/YeyingLab/ReactiveGWM-v2-Datasets
 
 # Datasets: Wizard (Yuzhe Wu)
-datasets/yuzhewu207/wizard
+datasets/YeyingLab/wizard
 datasets/yuzhewu207/wizard-precoded
 datasets/yuzhewu207/vrising4stage
 datasets/yuzhewu207/vrisingroam
 datasets/yuzhewu207/BOSSFIGHT
 datasets/yuzhewu207/BOSSFIGHTTOKEN
-datasets/yuzhewu207/bossfight-au
+datasets/YeyingLab/bossfight-au
 datasets/yuzhewu207/EYBXROAM
 datasets/yuzhewu207/EYBXBOSS
 datasets/yuzhewu207/EYBX22
 datasets/yuzhewu207/EYBX33PLACE2
 
 # Datasets: SCOPE (Zizhao Tong)
-datasets/zizhaotong/CrossFPS-train
-datasets/zizhaotong/CrossFPS-val
+datasets/YeyingLab/CrossFPS-train
+datasets/YeyingLab/CrossFPS-val
 datasets/zizhaotong/BattleField
 
 # Datasets: MaLiang (Shushan Xu)
-datasets/15y6u87/MaLiang-Data
+datasets/YeyingLab/MaLiang-Data
 datasets/15y6u87/game-bot
 datasets/15y6u87/game-recordings-2p5d
 

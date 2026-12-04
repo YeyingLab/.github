@@ -18,6 +18,7 @@ models/YeyingLab/ReactiveGWM-v2-Models
 models/YeyingLab/Wizard
 models/YeyingLab/SCOPE
 models/YeyingLab/MaLiang
+models/YeyingLab/UnboundRun
 models/zwpro/UniFit
 models/zwpro/boomvvt
 models/MatrixTeam/Incantation_preview_margit

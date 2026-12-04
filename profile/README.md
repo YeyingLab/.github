@@ -8,7 +8,7 @@ YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging 
 
 [Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Infrastructure](#world-model-infrastructure) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on)
 
-**16 projects · 15 papers · 15 open-source codebases · 11 models · 9 datasets · 4 demos**
+**16 projects · 15 papers · 15 open-source codebases · 12 models · 9 datasets · 4 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -38,7 +38,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <a href="https://yeyinglab.github.io/UnboundRun/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/unboundrun.gif" width="100%" alt="UnboundRun demo"></a>
 <p><b>UnboundRun</b> — Renders endless parkour at 40 fps.</p>
 <p>Every frame is generated live, in many art styles.</p>
-<p><a href="https://arxiv.org/abs/2612.02942">arXiv</a> · <a href="https://yeyinglab.github.io/UnboundRun/">Project</a> · <a href="https://huggingface.co/papers/2612.02942"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2612.02942.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/UnboundRun"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-unboundrun.svg" alt="GitHub stars" align="absmiddle"></a></p>
+<p><a href="https://arxiv.org/abs/2612.02942">arXiv</a> · <a href="https://yeyinglab.github.io/UnboundRun/">Project</a> · <a href="https://huggingface.co/papers/2612.02942"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2612.02942.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/UnboundRun"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-unboundrun.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/UnboundRun"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-yeyinglab-unboundrun.svg" alt="Hugging Face model downloads" align="absmiddle"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://yeyinglab.github.io/GameCrafter/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/gamecrafter.gif" width="100%" alt="GameCrafter demo"></a>

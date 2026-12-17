@@ -6,9 +6,9 @@
 
 YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging Face](https://huggingface.co/collections/yeyingjin/yeyinglab) · 📢 We're hiring research interns: [Join us](https://zhuanlan.zhihu.com/p/2070315664162689467)
 
-[Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Infrastructure](#world-model-infrastructure) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on)
+[Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Infrastructure](#world-model-infrastructure) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
 
-**16 projects · 15 papers · 15 open-source codebases · 12 models · 10 datasets · 4 demos**
+**17 projects · 16 papers · 16 open-source codebases · 12 models · 10 datasets · 4 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -70,10 +70,10 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <p><a href="https://arxiv.org/abs/2605.23345">arXiv</a> · <a href="https://yeyinglab.github.io/SCOPE/">Project</a> · <a href="https://huggingface.co/papers/2605.23345"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2605.23345.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/SCOPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-scope.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/SCOPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-yeyinglab-scope.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/collections/zizhaotong/crossfps"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-collection-zizhaotong-crossfps.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://teawhite.cn/ActionRoPE/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/actionrope.gif" width="100%" alt="ActionRoPE demo"></a>
+<a href="https://yeyinglab.github.io/ActionRoPE/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/actionrope.gif" width="100%" alt="ActionRoPE demo"></a>
 <p><b>ActionRoPE</b> — Keeps revisited scenes stable.</p>
 <p>Actions become world-coordinate rotary positions: 66% less revisit drift, on 1.3B–33B backbones.</p>
-<p><a href="https://arxiv.org/abs/2610.25861">arXiv</a> · <a href="https://teawhite.cn/ActionRoPE/">Project</a> · <a href="https://huggingface.co/papers/2610.25861"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2610.25861.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/ActionRoPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-actionrope.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/ActionRoPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hflike-model-yeyinglab-actionrope.svg" alt="Hugging Face model likes" align="absmiddle"></a> · <a href="https://huggingface.co/spaces/hugging-apps/actionrope">🤗 Demo</a></p>
+<p><a href="https://arxiv.org/abs/2610.25861">arXiv</a> · <a href="https://yeyinglab.github.io/ActionRoPE/">Project</a> · <a href="https://huggingface.co/papers/2610.25861"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2610.25861.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/ActionRoPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-actionrope.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/ActionRoPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hflike-model-yeyinglab-actionrope.svg" alt="Hugging Face model likes" align="absmiddle"></a> · <a href="https://huggingface.co/spaces/hugging-apps/actionrope">🤗 Demo</a></p>
 </td>
 </tr>
 <tr>
@@ -97,16 +97,16 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://teawhite.cn/worldmind_projectpage/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/worldmind.gif" width="100%" alt="WorldMind demo"></a>
+<a href="https://yeyinglab.github.io/WorldMind/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/worldmind.gif" width="100%" alt="WorldMind demo"></a>
 <p><b>WorldMind</b> — Makes NPCs reason, then act.</p>
 <p>The first decoupled world model for NPC behavior, from understanding to generation; preferred ~70% of the time. AAAI 2027.</p>
-<p><a href="https://arxiv.org/abs/2608.21439">arXiv</a> · <a href="https://teawhite.cn/worldmind_projectpage/">Project</a> · <a href="https://huggingface.co/papers/2608.21439"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2608.21439.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/WorldMind"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-worldmind.svg" alt="GitHub stars" align="absmiddle"></a></p>
+<p><a href="https://arxiv.org/abs/2608.21439">arXiv</a> · <a href="https://yeyinglab.github.io/WorldMind/">Project</a> · <a href="https://huggingface.co/papers/2608.21439"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2608.21439.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/WorldMind"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-worldmind.svg" alt="GitHub stars" align="absmiddle"></a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://inv-wzq.github.io/ReactiveGWM/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/reactivegwm.gif" width="100%" alt="ReactiveGWM demo"></a>
+<a href="https://yeyinglab.github.io/ReactiveGWM/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/reactivegwm.gif" width="100%" alt="ReactiveGWM demo"></a>
 <p><b>ReactiveGWM</b> — Lets NPCs react to players.</p>
 <p>NPCs follow Offense / Defense / Control strategies and transfer zero-shot to unseen games.</p>
-<p><a href="https://arxiv.org/abs/2605.15256">arXiv</a> · <a href="https://inv-wzq.github.io/ReactiveGWM/">Project</a> · <a href="https://huggingface.co/papers/2605.15256"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2605.15256.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/ReactiveGWM"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-reactivegwm.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/ReactiveGWM-Models"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-yeyinglab-reactivegwm-models.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/YeyingLab/ReactiveGWM-Datasets"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-yeyinglab-reactivegwm-datasets.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
+<p><a href="https://arxiv.org/abs/2605.15256">arXiv</a> · <a href="https://yeyinglab.github.io/ReactiveGWM/">Project</a> · <a href="https://huggingface.co/papers/2605.15256"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2605.15256.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/ReactiveGWM"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-reactivegwm.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/ReactiveGWM-Models"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-yeyinglab-reactivegwm-models.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/YeyingLab/ReactiveGWM-Datasets"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-yeyinglab-reactivegwm-datasets.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 </tr>
 <tr>
@@ -166,6 +166,21 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <p><b>UniFit</b> — Handles every try-on task in one model.</p>
 <p>Multi-garment, model-to-model and model-free try-on, aligned by a multimodal LLM. AAAI 2026.</p>
 <p><a href="https://arxiv.org/abs/2511.15831">arXiv</a> · <a href="https://ojs.aaai.org/index.php/AAAI/article/view/38279">Paper</a> · <a href="https://huggingface.co/papers/2511.15831"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2511.15831.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/UniFit"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-unifit.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/zwpro/UniFit"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-zwpro-unifit.svg" alt="Hugging Face model downloads" align="absmiddle"></a></p>
+</td>
+</tr>
+</table>
+
+## Beyond games: high-resolution images
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/YeyingLab/LoopHR"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/loophr.jpg" width="100%" alt="LoopHR results from 2K to 6K"></a>
+</td>
+<td width="50%" valign="middle">
+<p><b>LoopHR</b> — Turns a 512-px model into a 4K generator.</p>
+<p>Training-free; extra loop passes go only where detail is still missing. Up to 3.66× faster than DemoFusion at 4K.</p>
+<p><a href="https://arxiv.org/abs/2612.09152">arXiv</a> · <a href="https://github.com/YeyingLab/LoopHR"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-loophr.svg" alt="GitHub stars" align="absmiddle"></a></p>
 </td>
 </tr>
 </table>

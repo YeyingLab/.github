@@ -8,7 +8,7 @@ YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging 
 
 [Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Infrastructure](#world-model-infrastructure) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
 
-**17 projects · 16 papers · 16 open-source codebases · 12 models · 10 datasets · 4 demos**
+**17 projects · 16 papers · 16 open-source codebases · 10 models · 10 datasets · 3 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <td width="50%" valign="top">
 <a href="https://wyzardwu.github.io/wizard/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/wizard.gif" width="100%" alt="Wizard demo"></a>
 <p><b>Wizard</b> — Manipulates any world in real time.</p>
-<p>Describe an edit in plain language; a video model renders it at 24 FPS in 2 steps.</p>
+<p>Describe an edit in plain language; a video model renders it at 20 FPS in 2 steps.</p>
 <p><a href="https://arxiv.org/abs/2610.40339">arXiv</a> · <a href="https://wyzardwu.github.io/wizard/">Project</a> · <a href="https://huggingface.co/papers/2610.40339"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2610.40339.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/Wizard"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-wizard.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/Wizard"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-yeyinglab-wizard.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/YeyingLab/wizard"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-yeyinglab-wizard.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 </tr>
@@ -53,7 +53,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 </td>
 <td width="50%" valign="middle">
 <p><b>GameDirector</b> — Splits logic from rendering.</p>
-<p>An agent runs the rules, states and NPC tactics while a world model renders them: boss action quality +39.9%.</p>
+<p>An agent runs the rules, states and NPC tactics while a world model renders them: boss action quality +39.9%. ICLR 2027.</p>
 <p><a href="https://arxiv.org/abs/2609.25652">arXiv</a> · <a href="https://jimntu.github.io/gamedirector/">Project</a> · <a href="https://huggingface.co/papers/2609.25652"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2609.25652.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/GameDirector"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-gamedirector.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/GameDirector"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-yeyinglab-gamedirector.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/YeyingLab/GameDirector-Training-Data"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-yeyinglab-gamedirector-training-data.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 </tr>
@@ -72,16 +72,16 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <td width="50%" valign="top">
 <a href="https://yeyinglab.github.io/ActionRoPE/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/actionrope.gif" width="100%" alt="ActionRoPE demo"></a>
 <p><b>ActionRoPE</b> — Keeps revisited scenes stable.</p>
-<p>Actions become world-coordinate rotary positions: 66% less revisit drift, on 1.3B–33B backbones.</p>
-<p><a href="https://arxiv.org/abs/2610.25861">arXiv</a> · <a href="https://yeyinglab.github.io/ActionRoPE/">Project</a> · <a href="https://huggingface.co/papers/2610.25861"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2610.25861.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/ActionRoPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-actionrope.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/ActionRoPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hflike-model-yeyinglab-actionrope.svg" alt="Hugging Face model likes" align="absmiddle"></a> · <a href="https://huggingface.co/spaces/hugging-apps/actionrope">🤗 Demo</a></p>
+<p>Actions become world-coordinate rotary positions: 66% less revisit drift, on 1.3B–33B backbones. ICLR 2027.</p>
+<p><a href="https://arxiv.org/abs/2610.25861">arXiv</a> · <a href="https://yeyinglab.github.io/ActionRoPE/">Project</a> · <a href="https://huggingface.co/papers/2610.25861"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2610.25861.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/ActionRoPE"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-actionrope.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/spaces/hugging-apps/actionrope">🤗 Demo</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://danzer1xxxxchan.github.io/H3-World/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/h3world.gif" width="100%" alt="H3-World demo"></a>
+<a href="https://yeyinglab.github.io/H3-World/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/h3world.gif" width="100%" alt="H3-World demo"></a>
 <p><b>H3-World</b> — Turns language into world control.</p>
-<p>A video model's language understanding drives character and camera control, training only 0.199% of parameters.</p>
-<p><a href="https://arxiv.org/abs/2609.01560">arXiv</a> · <a href="https://danzer1xxxxchan.github.io/H3-World/">Project</a> · <a href="https://huggingface.co/papers/2609.01560"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2609.01560.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/H3-World"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-h3-world.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/DANNY621/H3-World"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-danny621-h3-world.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/spaces/hugging-apps/h3-world-action-demo">🤗 Demo</a></p>
+<p>A video model's language understanding drives character and camera control, training only 0.199% of parameters. ICLR 2027.</p>
+<p><a href="https://arxiv.org/abs/2609.01560">arXiv</a> · <a href="https://yeyinglab.github.io/H3-World/">Project</a> · <a href="https://huggingface.co/papers/2609.01560"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2609.01560.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/H3-World"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-h3-world.svg" alt="GitHub stars" align="absmiddle"></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://matrixteam-ai.github.io/pages/Incanation"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/incantation.gif" width="100%" alt="Incantation demo"></a>
@@ -105,8 +105,8 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <td width="50%" valign="top">
 <a href="https://yeyinglab.github.io/ReactiveGWM/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/reactivegwm.gif" width="100%" alt="ReactiveGWM demo"></a>
 <p><b>ReactiveGWM</b> — Lets NPCs react to players.</p>
-<p>NPCs follow Offense / Defense / Control strategies and transfer zero-shot to unseen games.</p>
-<p><a href="https://arxiv.org/abs/2605.15256">arXiv</a> · <a href="https://yeyinglab.github.io/ReactiveGWM/">Project</a> · <a href="https://huggingface.co/papers/2605.15256"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2605.15256.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/ReactiveGWM"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-reactivegwm.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/ReactiveGWM-Models"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-yeyinglab-reactivegwm-models.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/YeyingLab/ReactiveGWM-Datasets"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-yeyinglab-reactivegwm-datasets.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
+<p>Assign player or NPC roles to any character at start; one model simulates player moves and reactive NPC responses. ICLR 2027.</p>
+<p><a href="https://arxiv.org/abs/2605.15256">arXiv</a> · <a href="https://yeyinglab.github.io/ReactiveGWM/">Project</a> · <a href="https://huggingface.co/papers/2605.15256"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2605.15256.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/ReactiveGWM"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-reactivegwm.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/YeyingLab/ReactiveGWM-v2-Models"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-yeyinglab-reactivegwm-v2-models.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/YeyingLab/ReactiveGWM-v2-Datasets"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-yeyinglab-reactivegwm-v2-datasets.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 </tr>
 <tr>

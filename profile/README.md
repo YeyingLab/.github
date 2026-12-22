@@ -8,7 +8,7 @@ YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging 
 
 [Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Infrastructure](#world-model-infrastructure) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
 
-**17 projects · 16 papers · 16 open-source codebases · 10 models · 10 datasets · 3 demos**
+**17 projects · 17 papers · 16 open-source codebases · 10 models · 10 datasets · 3 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <a href="https://yeyinglab.github.io/GameCrafter/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/gamecrafter.gif" width="100%" alt="GameCrafter demo"></a>
 <p><b>GameCrafter</b> — Builds worlds from a prompt.</p>
 <p>Coding agents build a playable multi-gameplay 3D world; best overall score (87.77) on ten tasks.</p>
-<p><a href="https://github.com/YeyingLab/GameCrafter/blob/main/paper/GameCrafter.pdf">Paper</a> · <a href="https://yeyinglab.github.io/GameCrafter/">Project</a> · <a href="https://github.com/YeyingLab/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-gamecrafter.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/YeyingLab/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-yeyinglab-gamecrafter.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
+<p><a href="https://arxiv.org/abs/2612.31544">arXiv</a> · <a href="https://yeyinglab.github.io/GameCrafter/">Project</a> · <a href="https://huggingface.co/papers/2612.31544"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2612.31544.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-gamecrafter.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/YeyingLab/GameCrafter"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-yeyinglab-gamecrafter.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 </tr>
 <tr>

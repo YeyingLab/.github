@@ -8,7 +8,7 @@ YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging 
 
 [Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Infrastructure](#world-model-infrastructure) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
 
-**17 projects · 17 papers · 16 open-source codebases · 11 models · 10 datasets · 3 demos**
+**18 projects · 17 papers · 17 open-source codebases · 11 models · 10 datasets · 3 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -140,13 +140,17 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 
 <table>
 <tr>
-<td width="50%" valign="middle">
+<td width="50%" valign="top">
 <a href="https://yeyinglab.github.io/StoryEngine/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/storyengine.gif" width="100%" alt="StoryEngine demo"></a>
-</td>
-<td width="50%" valign="middle">
 <p><b>StoryEngine</b> — Turns a story into a multi-shot video.</p>
 <p>Every shot is grounded in an explicit story state.</p>
 <p><a href="https://arxiv.org/abs/2609.33627">arXiv</a> · <a href="https://yeyinglab.github.io/StoryEngine/">Project</a> · <a href="https://huggingface.co/papers/2609.33627"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2609.33627.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/StoryEngine"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-storyengine.svg" alt="GitHub stars" align="absmiddle"></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://yeyinglab.github.io/VAgentX-Bench/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/vagentx.gif" width="100%" alt="VAgentX demo"></a>
+<p><b>VAgentX</b> — Judges how a video agent works, not just its final film.</p>
+<p>A benchmark of 150 tasks and 30 films to repair: generation, tool failures and hidden defects.</p>
+<p><a href="https://yeyinglab.github.io/VAgentX-Bench/">Project</a> · <a href="https://github.com/YeyingLab/VAgentX-Bench">Code</a></p>
 </td>
 </tr>
 </table>

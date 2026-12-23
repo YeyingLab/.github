@@ -4,8 +4,7 @@
 # Scope: lab game-world-model, coding-agent, agentic-video and try-on work.
 # Left out on purpose: students' robotics/VLA repos (correctvla_data, failsafe_data,
 # maniskill_ft, *_for_openvla, openvla_ckpt), 2023 SD LoRAs, Free-TryOn (2024),
-# MatrixTeam repos outside Incantation, and the H3-World model (DANNY621/H3-World,
-# no longer public).
+# and MatrixTeam repos outside Incantation.
 
 # Models
 models/teawhite/ActionRoPE-internal
@@ -22,6 +21,7 @@ models/YeyingLab/UnboundRun
 models/zwpro/UniFit
 models/zwpro/boomvvt
 models/MatrixTeam/Incantation_preview_margit
+models/DANNY621/H3-World
 
 # Datasets: GameCrafter, ActionRoPE, WorldMind, MaLiang (Zhiyang Deng)
 datasets/YeyingLab/GameCrafter

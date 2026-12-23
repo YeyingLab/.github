@@ -8,7 +8,7 @@ YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging 
 
 [Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Infrastructure](#world-model-infrastructure) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
 
-**18 projects · 17 papers · 17 open-source codebases · 11 models · 10 datasets · 3 demos**
+**18 projects · 17 papers · 17 open-source codebases · 12 models · 10 datasets · 3 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -81,7 +81,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <a href="https://yeyinglab.github.io/H3-World/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/h3world.gif" width="100%" alt="H3-World demo"></a>
 <p><b>H3-World</b> — Turns language into world control.</p>
 <p>A video model's language understanding drives character and camera control, training only 0.199% of parameters. ICLR 2027.</p>
-<p><a href="https://arxiv.org/abs/2609.01560">arXiv</a> · <a href="https://yeyinglab.github.io/H3-World/">Project</a> · <a href="https://huggingface.co/papers/2609.01560"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2609.01560.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/H3-World"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-h3-world.svg" alt="GitHub stars" align="absmiddle"></a></p>
+<p><a href="https://arxiv.org/abs/2609.01560">arXiv</a> · <a href="https://yeyinglab.github.io/H3-World/">Project</a> · <a href="https://huggingface.co/papers/2609.01560"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2609.01560.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/H3-World"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-h3-world.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/DANNY621/H3-World"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-model-danny621-h3-world.svg" alt="Hugging Face model downloads" align="absmiddle"></a> · <a href="https://huggingface.co/spaces/hugging-apps/h3-world-action-demo">🤗 Demo</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://matrixteam-ai.github.io/pages/Incanation"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/incantation.gif" width="100%" alt="Incantation demo"></a>
@@ -184,7 +184,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <td width="50%" valign="middle">
 <p><b>LoopHR</b> — Turns a 512-px model into a 4K generator.</p>
 <p>Training-free; extra loop passes go only where detail is still missing. Up to 3.66× faster than DemoFusion at 4K.</p>
-<p><a href="https://arxiv.org/abs/2612.09152">arXiv</a> · <a href="https://github.com/YeyingLab/LoopHR"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-loophr.svg" alt="GitHub stars" align="absmiddle"></a></p>
+<p><a href="https://arxiv.org/abs/2612.09152">arXiv</a> · <a href="https://loophr.github.io/">Project</a> · <a href="https://huggingface.co/papers/2612.09152"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2612.09152.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/LoopHR"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-loophr.svg" alt="GitHub stars" align="absmiddle"></a></p>
 </td>
 </tr>
 </table>

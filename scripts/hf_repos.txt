@@ -1,6 +1,7 @@
 # Extra Hugging Face repos counted in the README's total download badges,
 # in addition to every Hugging Face repo the README links to.
 # One per line: models/OWNER/NAME or datasets/OWNER/NAME. Lines starting with # are ignored.
+# A line starting with ! keeps a repo the README links to out of the totals.
 # Scope: lab game-world-model, coding-agent, agentic-video and try-on work.
 # Left out on purpose: students' robotics/VLA repos (correctvla_data, failsafe_data,
 # maniskill_ft, *_for_openvla, openvla_ckpt), 2023 SD LoRAs, Free-TryOn (2024),
@@ -76,3 +77,6 @@ datasets/zwpro/OmniView
 # Datasets: Incantation (MatrixTeam)
 datasets/MatrixTeam/incantation-elden-ring-scenes
 datasets/MatrixTeam/incantation_pro_dataset
+
+# Collaborators' data, linked on the page but not counted in the lab total
+!datasets/OpenEnvisionLab/WorldAtlas

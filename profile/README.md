@@ -4,11 +4,11 @@
 
 **Real-time interactive game world models.** *Press a key, and the model draws the next frame of the game world.*
 
-YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging Face](https://huggingface.co/collections/yeyingjin/yeyinglab) · 📢 We're hiring research interns: [Join us](https://zhuanlan.zhihu.com/p/2070315664162689467)
+YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging Face](https://huggingface.co/collections/yeyingjin/yeyinglab) · 📢 We're hiring research interns: [Join us](mailto:jinyeying715@gmail.com)
 
-[Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Infrastructure](#world-model-infrastructure) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
+[Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Collaborations](#open-source-collaborations) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
 
-**18 projects · 17 papers · 17 open-source codebases · 12 models · 10 datasets · 3 demos**
+**20 projects · 18 papers · 18 open-source codebases · 12 models · 11 datasets · 3 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -121,17 +121,31 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 </tr>
 </table>
 
-## World-model infrastructure
+## Open-source collaborations
 
 <table>
 <tr>
-<td width="50%" valign="middle">
-<a href="https://openenvision.org/WorldFoundry"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/worldfoundry.jpg" width="100%" alt="WorldFoundry demo"></a>
+<td width="50%" valign="top">
+<a href="https://openenvision.org/GameMap/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/gamemap.jpg" width="100%" alt="GameMap website"></a>
+<p><b>GameMap</b> — An atlas for building games with AI.</p>
+<p>1,800+ games, 900+ of them playable, with source code, developer tools and research papers.</p>
+<p><a href="https://openenvision.org/GameMap/">Project</a></p>
 </td>
-<td width="50%" valign="middle">
+<td width="50%" valign="top">
+<a href="https://openenvision.org/WorldFoundry"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/worldfoundry.jpg" width="100%" alt="WorldFoundry demo"></a>
 <p><b>WorldFoundry</b> — Runs and evaluates any world model.</p>
 <p>270 models, 74 benchmarks and 62 metrics in one framework. #2 on HF Daily Papers.</p>
-<p><a href="https://arxiv.org/abs/2611.10771">arXiv</a> · <a href="https://openenvision.org/WorldFoundry">Project</a> · <a href="https://huggingface.co/papers/2611.10771"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2611.10771.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/OpenEnvision/WorldFoundry"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-openenvision-worldfoundry.svg" alt="GitHub stars" align="absmiddle"></a></p>
+<p><a href="https://arxiv.org/abs/2611.10771">arXiv</a> · <a href="https://openenvision.org/WorldFoundry">Project</a> · <a href="https://openenvision.github.io/WorldFoundry/docs">Docs</a> · <a href="https://huggingface.co/papers/2611.10771"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2611.10771.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/OpenEnvision/WorldFoundry"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-openenvision-worldfoundry.svg" alt="GitHub stars" align="absmiddle"></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://openenvision.org/WorldAtlas"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/worldatlas.jpg" width="100%" alt="WorldAtlas benchmark"></a>
+</td>
+<td width="50%" valign="middle">
+<p><b>WorldAtlas</b> — Tests whether generated worlds hold together.</p>
+<p>5,000 core world specs and 113 leaderboard runs across 44 models and variants: quality, consistency, physics and control.</p>
+<p><a href="https://arxiv.org/abs/2612.29238">arXiv</a> · <a href="https://openenvision.org/WorldAtlas">Project</a> · <a href="https://worldatlas.worldatlas-site.workers.dev/leaderboard/">Leaderboard</a> · <a href="https://huggingface.co/papers/2612.29238"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2612.29238.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/OpenEnvision/WorldAtlas"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-openenvision-worldatlas.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/datasets/OpenEnvisionLab/WorldAtlas"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-openenvisionlab-worldatlas.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 </tr>
 </table>

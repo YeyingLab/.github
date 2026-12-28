@@ -6,9 +6,9 @@
 
 YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging Face](https://huggingface.co/collections/yeyingjin/yeyinglab) · 📢 We're hiring research interns: [Join us](mailto:jinyeying715@gmail.com)
 
-[Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Collaborations](#open-source-collaborations) · [Agentic video](#beyond-games-agentic-video) · [Video generation](#beyond-games-controllable-video-generation) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
+[Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Collaborations](#open-source-collaborations) · [Agentic video](#beyond-games-agentic-video) · [Video generation](#beyond-games-controllable-video-generation) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images) · [Surveys & benchmarks](#surveys-and-benchmarks) · [Night, weather & shadow](#night-weather-and-shadow)
 
-**23 projects · 21 papers · 20 open-source codebases · 13 models · 11 datasets · 3 demos**
+**32 projects · 33 papers · 28 open-source codebases · 13 models · 11 datasets · 3 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -164,7 +164,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <a href="https://yeyinglab.github.io/VAgentX-Bench/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/vagentx.gif" width="100%" alt="VAgentX demo"></a>
 <p><b>VAgentX</b> — Judges how a video agent works, not just its final film.</p>
 <p>A benchmark of 150 tasks and 30 films to repair: generation, tool failures and hidden defects.</p>
-<p><a href="https://yeyinglab.github.io/VAgentX-Bench/">Project</a> · <a href="https://github.com/YeyingLab/VAgentX-Bench">Code</a></p>
+<p><a href="https://arxiv.org/abs/2612.37373">arXiv</a> · <a href="https://yeyinglab.github.io/VAgentX-Bench/">Project</a> · <a href="https://huggingface.co/papers/2612.37373"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2612.37373.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/YeyingLab/VAgentX-Bench">Code</a></p>
 </td>
 </tr>
 </table>
@@ -231,3 +231,24 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 </td>
 </tr>
 </table>
+
+## Surveys and benchmarks
+
+Written with collaborators.
+
+- **AI for Games in the Foundation Model Era** — A survey of six roles for AI in games, from playing and designing to building and testing.<br><a href="https://arxiv.org/abs/2609.16679">arXiv</a> · <a href="https://eurekaleo.github.io/awesome-ai-for-games/">Project</a> · <a href="https://huggingface.co/papers/2609.16679"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2609.16679.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/Eurekaleo/awesome-ai-for-games"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-eurekaleo-awesome-ai-for-games.svg" alt="GitHub stars" align="absmiddle"></a>
+- **Agentic World Modeling** — A survey of over 400 works, organized by three capability levels and four kinds of laws.<br><a href="https://arxiv.org/abs/2604.22748">arXiv</a> · <a href="https://agentic-world-modeling.xyz/">Project</a> · <a href="https://huggingface.co/papers/2604.22748"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2604.22748.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/matrix-agent/awesome-agentic-world-modeling"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-matrix-agent-awesome-agentic-world-modeling.svg" alt="GitHub stars" align="absmiddle"></a>
+- **AAAWorld** — How far a single prompt is from a AAA game: a benchmark of 1,001 games with human ratings.<br><a href="https://arxiv.org/abs/2611.38800">arXiv</a> · <a href="https://bench.cardinal-agi.com/aaaworld">Project</a> · <a href="https://huggingface.co/papers/2611.38800"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfpaper-2611.38800.svg" alt="Hugging Face paper upvotes" align="absmiddle"></a> · <a href="https://github.com/InfRec-Cardinal/AAAWorld"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-infrec-cardinal-aaaworld.svg" alt="GitHub stars" align="absmiddle"></a>
+- **VideoWeaver** — Evaluates and evolves the skills of long-video agents on 285 cases.<br><a href="https://arxiv.org/abs/2606.08091">arXiv</a> · <a href="https://github.com/JianhuiWei7/VideoWeaver"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-jianhuiwei7-videoweaver.svg" alt="GitHub stars" align="absmiddle"></a>
+
+## Night, weather and shadow
+
+Yeying Jin's first-author work on seeing clearly in difficult light and weather.
+
+- **Night enhancement** — Brightens dark areas while suppressing glare and floodlight. ECCV 2022.<br><a href="https://arxiv.org/abs/2207.10564">arXiv</a> · <a href="https://github.com/YeyingLab/night-enhancement"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-night-enhancement.svg" alt="GitHub stars" align="absmiddle"></a>
+- **Nighttime dehazing** — Removes haze and glow from night images. ACM MM 2023.<br><a href="https://arxiv.org/abs/2308.01738">arXiv</a> · <a href="https://github.com/YeyingLab/nighttime_dehaze"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-nighttime_dehaze.svg" alt="GitHub stars" align="absmiddle"></a>
+- **DC-ShadowNet** — Removes hard and soft shadows without paired data. ICCV 2021.<br><a href="https://arxiv.org/abs/2207.10434">arXiv</a> · <a href="https://github.com/YeyingLab/DC-ShadowNet-Hard-and-Soft-Shadow-Removal"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-dc-shadownet-hard-and-soft-shadow-removal.svg" alt="GitHub stars" align="absmiddle"></a>
+- **S-Aware** — Estimates reflectance free of shadows and highlights. AAAI 2023.<br><a href="https://arxiv.org/abs/2211.14751">arXiv</a> · <a href="https://github.com/YeyingLab/S-Aware-network"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-s-aware-network.svg" alt="GitHub stars" align="absmiddle"></a>
+- **DeS3** — Removes self-cast and soft shadows with diffusion. AAAI 2024.<br><a href="https://arxiv.org/abs/2211.08089">arXiv</a> · <a href="https://github.com/YeyingLab/DeS3_Deshadow"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-des3_deshadow.svg" alt="GitHub stars" align="absmiddle"></a>
+- **Fog removal** — Clears dense, uneven fog. ACCV 2022.<br><a href="https://arxiv.org/abs/2210.03061">arXiv</a> · <a href="https://github.com/YeyingLab/FogRemoval"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-fogremoval.svg" alt="GitHub stars" align="absmiddle"></a>
+- **Raindrop Clarity** — 15,186 day and night image sets for raindrop removal. ECCV 2024.<br><a href="https://arxiv.org/abs/2407.16957">arXiv</a> · <a href="https://github.com/YeyingLab/RaindropClarity"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yeyinglab-raindropclarity.svg" alt="GitHub stars" align="absmiddle"></a>

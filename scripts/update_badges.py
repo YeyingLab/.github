@@ -102,6 +102,9 @@ def paper_upvotes(href):
 
 def paper_total(text):
     links = set(re.findall(r'href="(https://huggingface\.co/papers/[^"/]+)"', text))
+    if os.path.exists(EXTRA):  # "!papers/ID" keeps a collaborators' paper out of the total
+        links -= {"https://huggingface.co/" + line.strip()[1:]
+                  for line in open(EXTRA, encoding="utf-8") if line.startswith("!papers/")}
     return sum(paper_upvotes(h) for h in sorted(links))
 
 

@@ -80,3 +80,8 @@ datasets/MatrixTeam/incantation_pro_dataset
 
 # Collaborators' data, linked on the page but not counted in the lab total
 !datasets/OpenEnvisionLab/WorldAtlas
+
+# Co-authored surveys and benchmarks: shown on the page, left out of the paper upvote total
+!papers/2609.16679
+!papers/2604.22748
+!papers/2611.38800

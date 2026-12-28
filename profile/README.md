@@ -182,7 +182,7 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <td width="50%" valign="top">
 <a href="https://hanbin92381.github.io/SwiftCam/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/swiftcam.gif" width="100%" alt="SwiftCam demo: one source video and three retakes"></a>
 <p><b>SwiftCam</b> — Retakes a fast scene from another moving camera.</p>
-<p>Every frame stays in sync with the source video; trained on 14,136 multi-camera events.</p>
+<p>Every frame stays in sync with the source video; built on GTA-SyncMotion, a new set of 14,136 multi-camera events.</p>
 <p><a href="https://arxiv.org/abs/2612.32054">arXiv</a> · <a href="https://hanbin92381.github.io/SwiftCam/">Project</a> · <a href="https://huggingface.co/papers/2612.32054">🤗 Paper</a></p>
 </td>
 </tr>

@@ -6,9 +6,9 @@
 
 YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging Face](https://huggingface.co/collections/yeyingjin/yeyinglab) · 📢 We're hiring research interns: [Join us](mailto:jinyeying715@gmail.com)
 
-[Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Collaborations](#open-source-collaborations) · [Agentic video](#beyond-games-agentic-video) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
+[Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Collaborations](#open-source-collaborations) · [Agentic video](#beyond-games-agentic-video) · [Video generation](#beyond-games-controllable-video-generation) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images)
 
-**20 projects · 18 papers · 18 open-source codebases · 12 models · 11 datasets · 3 demos**
+**23 projects · 21 papers · 20 open-source codebases · 13 models · 11 datasets · 3 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -165,6 +165,35 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <p><b>VAgentX</b> — Judges how a video agent works, not just its final film.</p>
 <p>A benchmark of 150 tasks and 30 films to repair: generation, tool failures and hidden defects.</p>
 <p><a href="https://yeyinglab.github.io/VAgentX-Bench/">Project</a> · <a href="https://github.com/YeyingLab/VAgentX-Bench">Code</a></p>
+</td>
+</tr>
+</table>
+
+## Beyond games: controllable video generation
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://yyang181.github.io/LatentDance/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/latentdance.gif" width="100%" alt="LatentDance demo"></a>
+<p><b>LatentDance</b> — Makes any character dance from one image.</p>
+<p>Identity is warped in latent space, not in pixels, so tails and wings move with the body. SIGGRAPH Asia 2026.</p>
+<p><a href="https://github.com/yyang181/LatentDance/blob/main/assets/paper/LatentDance_paper.pdf">Paper</a> · <a href="https://yyang181.github.io/LatentDance/">Project</a> · <a href="https://github.com/yyang181/LatentDance"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yyang181-latentdance.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/yyang181/LatentDance">🤗 Model</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://hanbin92381.github.io/SwiftCam/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/swiftcam.gif" width="100%" alt="SwiftCam demo: one source video and three retakes"></a>
+<p><b>SwiftCam</b> — Retakes a fast scene from another moving camera.</p>
+<p>Every frame stays in sync with the source video; trained on 14,136 multi-camera events.</p>
+<p><a href="https://arxiv.org/abs/2612.32054">arXiv</a> · <a href="https://hanbin92381.github.io/SwiftCam/">Project</a> · <a href="https://huggingface.co/papers/2612.32054">🤗 Paper</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/YinHan-Zhang/MagicPrompt"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/magicprompt.jpg" width="100%" alt="MagicPrompt: ultra-lightweight prompt tuning for video generation"></a>
+</td>
+<td width="50%" valign="middle">
+<p><b>MagicPrompt</b> — Adapts a video model by training under 1% of its parameters.</p>
+<p>Soft prompts inside attention steer text-, image- and control-to-video generation. ECCV 2026.</p>
+<p><a href="https://arxiv.org/abs/2607.14595">arXiv</a> · <a href="https://github.com/YinHan-Zhang/MagicPrompt"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-yinhan-zhang-magicprompt.svg" alt="GitHub stars" align="absmiddle"></a></p>
 </td>
 </tr>
 </table>

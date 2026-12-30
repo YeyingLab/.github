@@ -8,7 +8,7 @@ YeyingLab is led by [Yeying Jin](https://jinyeying.github.io/) · [🤗 Hugging 
 
 [Agentic gameplay](#agentic-gameplay-and-real-time-world-editing) · [Action & language control](#spatially-consistent-action-and-language-control) · [NPC behavior](#state-aware-gameplay-and-npc-behavior) · [Collaborations](#open-source-collaborations) · [Agentic video](#beyond-games-agentic-video) · [Video generation](#beyond-games-controllable-video-generation) · [Virtual try-on](#beyond-games-virtual-try-on) · [High-res images](#beyond-games-high-resolution-images) · [Surveys & benchmarks](#surveys-and-benchmarks) · [Night, weather & shadow](#night-weather-and-shadow)
 
-**32 projects · 33 papers · 28 open-source codebases · 13 models · 11 datasets · 3 demos**
+**32 projects · 33 papers · 29 open-source codebases · 14 models · 12 datasets · 3 demos**
 
 <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-data-yeyinglab.svg" alt="Total Hugging Face dataset downloads"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfdl-model-yeyinglab.svg" alt="Total Hugging Face model downloads"></a> <a href="https://github.com/YeyingLab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/orgstars-yeyinglab.svg" alt="Total GitHub stars"></a> <a href="https://huggingface.co/collections/yeyingjin/yeyinglab"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/sumhfpaper-yeyinglab.svg" alt="Total Hugging Face paper upvotes"></a>
 
@@ -182,8 +182,8 @@ https://github.com/user-attachments/assets/e070b091-178b-4faf-be39-83f433563232
 <td width="50%" valign="top">
 <a href="https://hanbin92381.github.io/SwiftCam/"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/assets/swiftcam.gif" width="100%" alt="SwiftCam demo: one source video and three retakes"></a>
 <p><b>SwiftCam</b> — Retakes a fast scene from another moving camera.</p>
-<p>Every frame stays in sync with the source video; built on GTA-SyncMotion, a new set of 14,136 multi-camera events.</p>
-<p><a href="https://arxiv.org/abs/2612.32054">arXiv</a> · <a href="https://hanbin92381.github.io/SwiftCam/">Project</a> · <a href="https://huggingface.co/papers/2612.32054">🤗 Paper</a></p>
+<p>Every frame stays in sync with the source video; built on SyncMotion, a new set of 14,136 multi-camera events.</p>
+<p><a href="https://arxiv.org/abs/2612.32054">arXiv</a> · <a href="https://hanbin92381.github.io/SwiftCam/">Project</a> · <a href="https://huggingface.co/papers/2612.32054">🤗 Paper</a> · <a href="https://github.com/hanbin92381/SwiftCam"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/stars-hanbin92381-swiftcam.svg" alt="GitHub stars" align="absmiddle"></a> · <a href="https://huggingface.co/hanbin92381/SwiftCam">🤗 Model</a> · <a href="https://huggingface.co/datasets/hanbin92381/SyncMotion"><img src="https://raw.githubusercontent.com/YeyingLab/.github/main/profile/badges/hfdl-data-hanbin92381-syncmotion.svg" alt="Hugging Face dataset downloads" align="absmiddle"></a></p>
 </td>
 </tr>
 <tr>
